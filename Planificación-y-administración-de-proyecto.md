@@ -61,6 +61,6 @@ Features
 **Como usuario quiero adelantar o atrasar la canción para búsqueda de parte especifica de la misma**
 
 * Funcionalidad adelantar o atrasar
-* Implementación grafica del slider
+* Implementación gráfica del slider
 ### Asignación de tareas a cada miembro del equipo
 ![](https://github.com/gabogh123/Datos2/blob/master/asignaci%C3%B3n%20user%20stories.jpg)
