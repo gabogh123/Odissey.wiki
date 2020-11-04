@@ -41,5 +41,16 @@ Features
 * Para la tercera y última iteración se realizará el manejo de la memoria, presentando el estado de uso de esta en todo momento de manera dinámica. Así mismo, se realizará el modo paginación que permitirá reducir la tabla de valores y pagina el programa para reducir la cantidad de memoria utilizada al momento. 
 
 ### Descomposición de cada user story
+**Como usuario quiero cargar la biblioteca para mostrar las canciones disponibles**
+
+* Crear ventana principal
+* Diseño de la interfaz
+* Implementacion grafica de la biblioteca
+
+**Como usuario quiero seleccionar cualquier canción para reproducirla**
+
+**Como usuario quiero pausar la canción para resumirla luego**
+
+**Como usuario quiero adelantar o atrasar la canción para búsqueda de parte especifica de la misma**
 ### Asignación de tareas a cada miembro del equipo
 ![](https://github.com/gabogh123/Datos2/blob/master/asignaci%C3%B3n%20user%20stories.jpg)
