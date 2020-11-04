@@ -1,4 +1,4 @@
-Descripción detallada de los algoritmos desarrollados
+**Descripción detallada de los algoritmos desarrollados**
 
 * Para la creación del tableView fue necesario crear un modelo para definir la tabla de canciones por mostrar. A partir de la creación del modelo, es posible definir ciertos parámetros como cambiar los headers, cambiar la edición de las casillas y ordenar las columnas entre otros.
 
