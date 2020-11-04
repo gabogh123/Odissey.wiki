@@ -31,6 +31,15 @@ Features
 * Por último, el modo de pginación tiene una criticalidad baja, ya que no se utiliza de manera continua y el programa sigue cumpliendo sus funciones teniendo el infinite scrolling.
 
 ### Plan de iteraciones
+
+![](https://github.com/gabogh123/Datos2/blob/master/plan%20iteraciones.jpg)
+
+* Para la primera iteración del programa se procederá a realizar la posibilidad de cargar las librerías deseadas. Para esto será necesario realizar un lector de archivos .csv que ayude a parsear los valores y presentarlos en una tabla al usuario
+
+* En la segunda iteración se realizará el reproductor. Este se realizará mediante la utilización de la clase QMedaiiaPlayer y  a partir de esta se procederán a crear funciones como reproducir, pausar, adelantar canción y definir el volumen. Además, para poder reproducir la canción deseada se deberá leer los elementos de las casillas que el usuario seleccione para escuchar
+
+* Para la tercera y última iteración se realizará el manejo de la memoria, presentando el estado de uso de esta en todo momento de manera dinámica. Así mismo, se realizará el modo paginación que permitirá reducir la tabla de valores y pagina el programa para reducir la cantidad de memoria utilizada al momento. 
+
 ### Descomposición de cada user story
 ### Asignación de tareas a cada miembro del equipo
 ![](https://github.com/gabogh123/Datos2/blob/master/asignaci%C3%B3n%20user%20stories.jpg)
