@@ -45,12 +45,22 @@ Features
 
 * Crear ventana principal
 * Diseño de la interfaz
-* Implementacion grafica de la biblioteca
+* Implementación grafica de la biblioteca
 
 **Como usuario quiero seleccionar cualquier canción para reproducirla**
 
+* Administrar canciones por artista
+* Funcionalidad reproducir media
+* Selección de canción
+
 **Como usuario quiero pausar la canción para resumirla luego**
 
+* Manejo del tiempo de canción
+* Implementación grafica del pausado
+
 **Como usuario quiero adelantar o atrasar la canción para búsqueda de parte especifica de la misma**
+
+* Funcionalidad adelantar o atrasar
+* Implementación grafica del slider
 ### Asignación de tareas a cada miembro del equipo
 ![](https://github.com/gabogh123/Datos2/blob/master/asignaci%C3%B3n%20user%20stories.jpg)
