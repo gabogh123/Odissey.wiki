@@ -20,11 +20,11 @@ Features
 
 * El segundo, que implica la reproducción de las canciones también posee una criticalidad alta, debido a que es la parte principal del reproductor y si esto no es posible el usuario no puede hacer uso del programa.
 
-*Como tercer user story, el conocer la informaci{on de las canciones tiene una criticalidad baja, porque a pesar de que su uso es alto y está en constante funcionamiento, el usuario podría seguir utilizando la aplicación sin conocer datos como el artista, el álbum y la fecha de creación de las canciones.
+* Como tercer user story, el conocer la informaci{on de las canciones tiene una criticalidad baja, porque a pesar de que su uso es alto y está en constante funcionamiento, el usuario podría seguir utilizando la aplicación sin conocer datos como el artista, el álbum y la fecha de creación de las canciones.
 
 * Pausar y reanudar las reproducciones tiene una criticalidad media, ya que el programa seguiría funcionando de buena forma sin este, sin embargo es bastante utilizado y parte clave de los reproductores musicales.
 
-*El quinto user story tiene como objetivo adelantar y atrasar las canciones a medida que el usuario lo desee; teniendo una criticalidad y un uso bajo, ya que no es tan importante y el usuario puede seguir utilizando el programa sin este.
+* El quinto user story tiene como objetivo adelantar y atrasar las canciones a medida que el usuario lo desee; teniendo una criticalidad y un uso bajo, ya que no es tan importante y el usuario puede seguir utilizando el programa sin este.
 
 * Como sexto user story, el conocer la memoria en tiempo real tiene una importancia baja, ya que sin esta el programa funciona de manera óptima, a pesar de esto este si tiene un uso alto porque se ejecuta durante todo el tiempo de funcionamiento de OdisseyRadio.
 
@@ -33,3 +33,4 @@ Features
 ### Plan de iteraciones
 ### Descomposición de cada user story
 ### Asignación de tareas a cada miembro del equipo
+![](https://github.com/gabogh123/Datos2/blob/master/asignaci%C3%B3n%20user%20stories.jpg)
