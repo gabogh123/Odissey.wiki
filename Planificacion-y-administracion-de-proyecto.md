@@ -10,7 +10,12 @@ Features
 * Mostrar informacion de las canciones
 * Modo no paginacion
 * Mostrar uso de memoria
+
+
 ### Distribucion de historias de usuario por criticalidad
+
+![](https://github.com/gabogh123/Datos2/blob/master/User%20Stories.jpg)
+
 ### Plan de iteraciones
 ### Descomposicion de cada user story
 ### Asignacion de tareas a cada miembro del equipo
