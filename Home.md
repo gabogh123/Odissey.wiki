@@ -1,26 +1,26 @@
-                                                     Instituto Tecnológico de Costa Rica
+                                             Instituto Tecnológico de Costa Rica
 
 
 
-                                                 Area Académica de Ingeniería en Computadores
+                                         Area Académica de Ingeniería en Computadores
 
 
 
-                                                CE2103 - Algoritmos y Estructuras de Datos II
+                                         CE2103 - Algoritmos y Estructuras de Datos II
 
-                                                        Prof. Antonio González Torres
-
-
-
-                                                                  Proyecto #1
+                                                Prof. Antonio González Torres
 
 
 
-
-                                                  Carlos Steve Alvarado Méndez - 2016247004
-                                                  Gabriel Gonzalez - 
+                                                         Proyecto #1
 
 
 
-                                                                     2020
+
+                                          Carlos Steve Alvarado Méndez - 2016247004
+                                          Gabriel Gonzalez - 
+
+
+
+                                                            2020
 
