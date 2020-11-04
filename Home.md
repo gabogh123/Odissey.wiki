@@ -18,7 +18,7 @@
 
 
                                           Carlos Steve Alvarado Méndez - 2016247004
-                                          Gabriel Gonzalez - 
+                                          Gabriel González Houdelath   - 2017136865   
 
 
 
