@@ -1,1 +1,1 @@
-Descripcion del problema
+OdisseyRadio es un programa para visualizar metadata y reproducir canciones. Para la utilización dee ste el usuario carga las librerías por medio de archivos .csv y las carga para reproducir las mismas. Además, el programa le permite visualizar de manera dinámica la utilización de memoria y la paginación de las librerías.
