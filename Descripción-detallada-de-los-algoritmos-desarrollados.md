@@ -6,5 +6,9 @@
 
 * Para la creaciòn del reproductor se creó un player con la librería QMediaPlayer, la cual posee funciones propias como play, pause, stop entre otras. Una vez creado este, se procedió a crear botones en la pantalla principal que realizaran las dichas funciones.
 
-* Para realizar el adelanto o atraso de la canción a partir del slider del progreso se conectó el player con la duración del audio a reproducir, y guardar esta variable para así poder determinar la duración y gaurdar la posición de manera dinámica de la canción para atrasarla y adelantarla según guste el usaurio.
+* Para realizar el adelanto o atraso de la canción a partir del slider del progreso se conectó el player con la duración del audio a reproducir, y guardar esta variable para así poder determinar la duración y guardar la posición de manera dinámica de la canción para atrasarla y adelantarla según guste el usuario.
+
+* Para averiguar la memoria en uso, se creo un método el cual lee un archivo ubicado en "/proc/self/stat" el cual contiene varios stats del proceso incluido el que nos importa(la memoria). Entonces se procede a leer el stat de memoria y lo almacenamos en un string. Luego con la ayuda de QTimer hacemos que cada dos segundos se ejecute el proceso para obtener el uso de la memoria en tiempo real;
+
+* Para la paginación se implemento un método llamado loadPage() , un contador de la pagina actual y un flag paginate. El método hace posible la carga de la pagina dependiendo del numero actual de la pagina y el flag permite saber si se quiere cargar mediante paginación o no paginación. Esta ultima opción es posible cambiarla dentro de la interfaz. 
 
